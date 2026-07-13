@@ -61,6 +61,15 @@ export default function Navbar({ currentView, setView, onBookClick }: NavbarProp
             {currentView === 'home' ? (
               <>
                 <button
+                  onClick={() => setView('admin')}
+                  className="flex items-center space-x-2 text-stone-400 hover:text-amber-400 text-sm font-medium tracking-wider px-3 py-2 rounded-lg hover:bg-stone-900/50 transition-all duration-200 border border-transparent hover:border-amber-500/10"
+                  id="btn-to-admin"
+                >
+                  <LayoutDashboard className="w-4 h-4" />
+                  <span>Панель управления</span>
+                </button>
+                
+                <button
                   onClick={onBookClick}
                   className="flex items-center space-x-2 bg-amber-500 hover:bg-amber-600 active:bg-amber-700 text-black font-display font-semibold tracking-wider text-sm px-6 py-3 rounded-lg shadow-[0_4px_20px_rgba(212,175,55,0.15)] hover:shadow-[0_4px_25px_rgba(212,175,55,0.25)] transition-all duration-300 hover:-translate-y-0.5"
                   id="btn-header-booking"
