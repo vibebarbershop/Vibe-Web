@@ -1,0 +1,6 @@
+{
+  "name": "Vibe Barbershop",
+  "description": "A sleek, minimalist barbershop website with integrated master scheduling, admin dashboard, and Telegram bot notification system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

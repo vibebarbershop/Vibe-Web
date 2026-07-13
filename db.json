@@ -1,0 +1,49 @@
+{
+  "services": [],
+  "masters": [],
+  "bookings": [],
+  "emails": [
+    {
+      "id": "em_conf_x04sct1",
+      "bookingId": "b_evftdqo",
+      "clientEmail": "asdasd@gmail.com",
+      "clientName": "фвы",
+      "type": "confirmation",
+      "subject": "✂️ Ваша запись в Vibe Barbershop подтверждена!",
+      "content": "Здравствуйте, фвы!\n\nВаша запись успешно подтверждена.\n\n💈 Мастер: Алекс Вайб\n✂️ Услуга: Мужская стрижка\n📅 Дата: 2026-07-13\n⏰ Время: 10:00\n📍 Адрес: Av. Van Volxem 248, 1190 Forest\n⏱️ Длительность: 45 мин.\n💰 Стоимость: 1800 €\n\nЖдем вас! Приезжайте на 10 минут раньше для чашечки кофе ☕.",
+      "sendAt": "immediate",
+      "status": "sent",
+      "sentAt": "2026-07-12T02:32:21.728Z"
+    },
+    {
+      "id": "em_rem_s7dcutb",
+      "bookingId": "b_evftdqo",
+      "clientEmail": "asdasd@gmail.com",
+      "clientName": "фвы",
+      "type": "reminder",
+      "subject": "⏳ Напоминание: Завтра ваша запись в Vibe Barbershop!",
+      "content": "Привет, фвы!\n\nНапоминаем, что завтра (12.07.2026) в 10:00 у вас запись к барберу Алекс Вайб.\n\n✂️ Услуга: Мужская стрижка\n📍 Наш адрес: Av. Van Volxem 248, 1190 Forest\n\nПожалуйста, приезжайте заранее за 10-15 минут, чтобы расслабиться и настроиться на классный вайб. До встречи!",
+      "sendAt": "2026-07-12",
+      "status": "sent",
+      "sentAt": "2026-07-12T02:32:24.918Z"
+    },
+    {
+      "id": "em_react_euxfkuz",
+      "bookingId": "b_evftdqo",
+      "clientEmail": "asdasd@gmail.com",
+      "clientName": "фвы",
+      "type": "reactivation",
+      "subject": "💈 Мы давно не виделись в Vibe Barbershop!",
+      "content": "Привет, фвы!\n\nПрошел ровно месяц с вашего крайнего визита к мастеру Алекс Вайб.\n\nВолосы уже наверняка отросли, а борода требует четких линий. Самое время освежить ваш фирменный стиль!\n\nЗапишитесь в один клик: https://ais-dev-rditvr5n573fur6due2cs2-217904484006.europe-west1.run.app\n\nС уважением,\nКоманда VIBE",
+      "sendAt": "2026-08-12",
+      "status": "sent",
+      "sentAt": "2026-07-12T02:33:32.172Z"
+    }
+  ],
+  "telegramSettings": {
+    "notifyNewBookings": true,
+    "notifyCancellations": true,
+    "autoConfirmEmails": true
+  },
+  "telegramSubscribers": []
+}
